@@ -4,7 +4,9 @@ Uma landing page responsiva com tema de restaurante, construída com HTML, CSS e
 
 ## 🌐 Visualize o projeto:
 
-**[Ver Projeto Online]()**
+<img width="1898" height="901" alt="image" src="https://github.com/user-attachments/assets/78450010-38b6-4891-a905-db03190f9523" />
+
+**[Ver Projeto Online](https://landing-page-food-theme-woad.vercel.app/)**
 
 ## 🛠️ Tecnologias Utilizadas
 
